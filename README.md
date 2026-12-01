@@ -5,7 +5,7 @@ A personal project to build an agent that finds a low-cost route to a destinatio
 ## Project details
 
 - **Project:** Flood-Aware Route Planner for Accra
-- **Owner:** [Your Name]
+- **Owner:** Ekow Smith
 - **Start date:** December 1, 2026
 - **Target deadline:** December 22, 2026
 - **Status:** Planned
